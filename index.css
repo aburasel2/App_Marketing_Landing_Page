@@ -25,6 +25,7 @@ body{
     background-color: rgb(117, 167, 167);
     display: flex;
     justify-content: space-between;
+    align-items: center;
     padding: 20px 20px;
     z-index: 999991;
     position: sticky;
@@ -186,4 +187,30 @@ body{
     background-color: var(--secondary-color);
     color: var(--accent-color);
     text-align: center;
+}
+
+@media (max-width: 768px ){
+    .header{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .Features{
+        grid-template-columns: 1fr;
+    }
+
+    .Hero{
+        flex-direction: column-reverse;
+        text-align: center;
+
+    }
+
+    .Pricing{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer{
+        grid-template-columns: 1fr;
+    }
 }
